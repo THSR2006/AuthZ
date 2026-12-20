@@ -1,0 +1,11 @@
+**
+!Dockerfile
+!package.json
+!package-lock.json
+!index.js
+!src/
+!src/**
+!scripts/
+!scripts/**
+!database/
+!database/**
