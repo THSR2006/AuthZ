@@ -1,0 +1,29 @@
+{
+  "name": "authz",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node index.js",
+    "test": "node --test",
+    "start": "node index.js",
+    "setup": "node scripts/init.js && node scripts/migrate.js",
+    "integration": "TEST_MYSQL=1 node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/THSR2006/AuthZ.git"
+  },
+  "keywords": [],
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/THSR2006/AuthZ/issues"
+  },
+  "homepage": "https://github.com/THSR2006/AuthZ#readme",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mysql2": "^3.27.0",
+    "zod": "^4.6.7"
+  }
+}
